@@ -1,0 +1,104 @@
+ALPHA AI v0.7 — GITHUB PAGES SETUP (ANDROID PHONE)
+=================================================
+
+IMPORTANT
+---------
+- This ZIP is a browser/PWA test build, NOT an Android APK.
+- Extract this ZIP first. Do NOT upload this ZIP file itself to GitHub.
+- Upload the 7 website files listed below to the ROOT of your repository.
+- Do NOT upload private chats, passwords, personal photos, or API keys.
+- A GitHub Pages website from a public repository is publicly accessible.
+
+FILES TO UPLOAD (ALL 7)
+-----------------------
+1. index.html                 (must be at repository root)
+2. manifest.webmanifest
+3. sw.js
+4. icon-192.png
+5. icon-512.png
+6. icon-192.svg
+7. icon-512.svg
+
+STEP 1 — CREATE A GITHUB ACCOUNT
+--------------------------------
+1. Open https://github.com in Chrome.
+2. Tap Sign up and follow the account verification steps.
+3. Use an email account you can access. Never share your password or verification code.
+
+STEP 2 — CREATE A REPOSITORY
+----------------------------
+1. Sign in to GitHub.
+2. Tap the + menu (or New repository).
+3. Repository name: alpha-ai-web-test
+4. Description: Alpha AI v0.7 browser/PWA test
+5. Choose Public (GitHub Free Pages requires a public repo).
+6. Add a README is optional. Tap Create repository.
+
+STEP 3 — EXTRACT ZIP ON ANDROID
+-------------------------------
+1. Open your phone's Files / File Manager app.
+2. Open Downloads.
+3. Tap alpha-ai-v07-github-pages-ready.zip and choose Extract.
+4. Open the extracted folder.
+5. Confirm all 7 website files listed above are visible.
+
+STEP 4 — UPLOAD THE 7 FILES
+---------------------------
+1. Open your new repository in Chrome.
+2. Tap Add file > Upload files.
+3. Tap choose your files / Browse.
+4. Open the extracted folder and select ALL 7 website files.
+   If Android's picker does not allow multi-select, upload files in two or more batches.
+5. Confirm the file list shows index.html, manifest.webmanifest, sw.js,
+   icon-192.png, icon-512.png, icon-192.svg and icon-512.svg.
+6. Scroll down to Commit changes.
+7. Commit message: Add Alpha AI v0.7 PWA files
+8. Commit directly to main and tap Commit changes.
+9. IMPORTANT: On the repository's Code tab, index.html must appear at the
+   top/root level beside manifest.webmanifest and sw.js. Do not leave them
+   inside another alpha-ai-v07 folder.
+
+STEP 5 — TURN ON GITHUB PAGES
+-----------------------------
+1. In the repository, open Settings.
+2. Open Pages (sometimes under Code and automation > Pages).
+3. Under Build and deployment, select Deploy from a branch.
+4. Branch: main
+5. Folder: /(root)
+6. Tap Save.
+7. Return to Settings > Pages. Wait until GitHub shows the published site URL.
+   It will usually look like:
+   https://YOUR-USERNAME.github.io/alpha-ai-web-test/
+8. Open that exact HTTPS URL in Chrome.
+
+STEP 6 — TEST ALPHA AI
+----------------------
+1. Check that the address starts with https:// (not content:// or file://).
+2. Open the profile/settings panel > AI model.
+3. Keep Wi-Fi connected and tap Install / Load model.
+4. Allow the first model/runtime files to download. The model is NOT inside this ZIP.
+5. Wait for Model Ready. If it fails, record the exact error shown.
+6. Test one Hindi, one Hinglish and one English prompt.
+7. Only after Model Ready, enable airplane mode and test a new prompt.
+
+TROUBLESHOOTING
+---------------
+- 404: ensure index.html is at the repository root; check Settings > Pages.
+- content:// address: you opened a local file; open the https:// GitHub Pages URL.
+- No WebGPU adapter: this browser/device may not support the required WebGPU
+  path. Do not change Chrome flags; use the native Android + LiteRT-LM route.
+- Model download fails: check Wi-Fi, available storage, browser compatibility,
+  and the exact error. Do not repeatedly clear browser storage after a model loads.
+- Chat remains locked until the real model reaches Model Ready; no fake replies
+  are shown in this build.
+
+PRIVACY AND LIMITS
+------------------
+- GitHub Pages content is public. Do not publish private user data.
+- This is a PWA/browser test, not a Play Store app or APK.
+- Browser storage/cache may be cleared by Android/Chrome. It is not equivalent
+  to durable app-private model storage in a native Android application.
+- First-time website/runtime/model download needs internet. Offline inference
+  can be tested only after successful loading and cache persistence.
+- Model quality is limited by the selected small Qwen3 model; it is not
+  human-level and may make mistakes.
